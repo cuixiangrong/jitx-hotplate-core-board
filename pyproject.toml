@@ -1,0 +1,16 @@
+[project]
+name = "jitx-hotplate-core-board"
+version = "0.1.0"
+description = "JITX hot-plate controller mainboard skeleton for small PCB soldering work"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+  "jitx==4.0.5",
+  "jitxlib-standard==4.0.1",
+]
+
+[tool.jitx]
+exclude = [
+  "build",
+  "dist",
+]

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+build/
+dist/
+.jitx-cache/
+.pytest_cache/
+.mypy_cache/
+designs/
+.socket.jitx
+.venv_sync_last
+
